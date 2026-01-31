@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>✨ Star Wish App</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="stars-background"></div>
+    
+    <div class="container">
+        <header>
+            <h1>✨ Make a Wish Upon a Star ✨</h1>
+            <p class="subtitle">Draw stars with your mouse and send your wishes to the universe</p>
+        </header>
+
+        <div class="canvas-container">
+            <canvas id="galaxyCanvas"></canvas>
+            <div class="instructions" id="instructions">
+                <p>🎨 Click and drag to draw stars</p>
+                <p>✍️ Write your wish below</p>
+                <p>🚀 Click "Send to Universe" to launch!</p>
+            </div>
+        </div>
+
+        <div class="wish-container">
+            <textarea 
+                id="wishInput" 
+                placeholder="Write your wish here... ✨"
+                maxlength="200"
+            ></textarea>
+            <div class="button-group">
+                <button id="sendBtn" class="btn-primary">
+                    <span>🚀 Send to Universe</span>
+                </button>
+                <button id="clearBtn" class="btn-secondary">
+                    <span>🔄 Clear Canvas</span>
+                </button>
+            </div>
+        </div>
+
+        <div class="stats">
+            <div class="stat-item">
+                <span class="stat-label">Stars Created:</span>
+                <span class="stat-value" id="starCount">0</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label">Wishes Sent:</span>
+                <span class="stat-value" id="wishCount">0</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
